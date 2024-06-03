@@ -6,7 +6,7 @@ The following is a simple template for this wiki.
 
 --------- ** ---------
 
-### Title
+### What I Learned Today
 
 Description
 
