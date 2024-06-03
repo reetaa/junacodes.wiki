@@ -1,4 +1,4 @@
-### ### Title of What I Learned Today
+### Title of What I Learned Today
 
 1. Description
 
